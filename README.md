@@ -12,7 +12,7 @@ Para adicionar ou remover um item, copie ou remova o bloco correspondente em `re
 
 Os vínculos exibidos na coluna lateral são os itens de `education` e `experience` marcados com `current: true`. Remova essa marcação quando um vínculo terminar ou adicione-a ao vínculo atual.
 
-Os arquivos de layout ficam em `_includes/`; o estilo visual está em `assets/style.css`. A localização pessoal é mantida em `location`. Os nomes oficiais da universidade e dos eventos acadêmicos preservam o Campus de Quixadá quando necessário.
+Os arquivos de layout ficam em `_includes/`; o estilo visual está em `assets/style.css`. Para mudar a paleta de destaque, edite `accent`, `accent_soft` e `accent_highlight` em [_data/theme.yml](_data/theme.yml). A localização pessoal é mantida em `location`. Os nomes oficiais da universidade e dos eventos acadêmicos preservam o Campus de Quixadá quando necessário.
 
 ## Publicar
 

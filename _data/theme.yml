@@ -1,0 +1,4 @@
+# Cores de destaque do site. Altere estes valores para mudar a paleta.
+accent: "#3f6f55"
+accent_soft: "#b7cbbd"
+accent_highlight: "#a5c78f"
