@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light;
+  --ink: #202631;
+  --muted: #596675;
+  --blue: #1769aa;
+  --line: #d7dee5;
+  --paper: #fff;
+  --wash: #f2f5f7;
+  --gold: #f3e7b2;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--wash); color: var(--ink); font: 16px/1.7 Georgia, "Times New Roman", serif; }
+a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #0c4778; }
+.site-header, main, footer { width: min(100% - 32px, 790px); margin-inline: auto; }
+.site-header { padding-top: 38px; }
+.site-title { color: var(--ink); font-size: 1.8rem; font-weight: bold; text-decoration: none; }
+.site-header p { color: var(--muted); margin: 2px 0 22px; }
+nav { display: flex; flex-wrap: wrap; gap: 0; border-block: 1px solid #b8c3cd; }
+nav a { padding: 10px 17px 10px 0; margin-right: 20px; font: 600 .92rem/1.2 Arial, sans-serif; text-decoration: none; }
+main { background: var(--paper); padding: 20px 38px 34px; }
+section { padding: 15px 0 20px; border-bottom: 1px solid var(--line); }
+section:last-child { border-bottom: 0; }
+h1, h2 { line-height: 1.25; }
+h1 { font-size: 1.8rem; margin: 8px 0 14px; }
+h2 { font-size: 1.25rem; margin: 0 0 14px; }
+p { margin: 0 0 12px; }
+.links { margin-top: 18px; font-family: Arial, sans-serif; font-size: .94rem; }
+.item-list { list-style: none; padding: 0; margin: 0; }
+.item-list li { display: grid; grid-template-columns: 76px 1fr; gap: 10px; padding: 8px 0; }
+.date, small { color: var(--muted); }
+small { font-size: .88rem; }
+.badge { display: inline-block; padding: 1px 8px; border: 1px solid #cbb760; border-radius: 3px; background: var(--gold); color: #51420a; font: 700 .74rem Arial, sans-serif; white-space: nowrap; }
+footer { padding: 15px 0 32px; color: var(--muted); font: .85rem Arial, sans-serif; }
+@media (max-width: 540px) { .site-header { padding-top: 24px; } main { padding: 16px 20px 24px; } nav a { margin-right: 13px; padding-block: 9px; } .item-list li { grid-template-columns: 1fr; gap: 1px; } }
