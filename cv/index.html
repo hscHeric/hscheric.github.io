@@ -1,38 +1,39 @@
+---
+nav_active: cv
+---
+{% assign p = site.data.profile %}
 <!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Currículo acadêmico e profissional de Heric da Silva Cruz.">
-  <title>Currículo — Heric da Silva Cruz</title>
-  <link rel="stylesheet" href="../assets/style.css">
+  <meta name="description" content="Currículo acadêmico e profissional de {{ p.name | escape }}.">
+  <title>{{ p.name | escape }}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
   <div class="pixel-field" aria-hidden="true"></div>
-  <header class="masthead">
-    <a class="wordmark" href="../" aria-label="Heric da Silva Cruz, página inicial"><span class="mark">HSC</span><span>heric da silva cruz<span class="cursor">_</span></span></a>
-    <div class="masthead-note">CADERNO DIGITAL <span>///</span> CIÊNCIA DA COMPUTAÇÃO</div>
-  </header>
+  {% include site-header.html %}
   <div class="layout">
-    <aside class="sidebar">
-      <div class="side-label">NAVEGAÇÃO <span>01—03</span></div>
-      <nav aria-label="Navegação principal">
-        <a href="../"><b>01</b> Início <span>↗</span></a>
-        <a href="../publications/"><b>02</b> Publicações <span>↗</span></a>
-        <a class="selected" href="./"><b>03</b> Currículo <span>↗</span></a>
-      </nav>
-      <div class="side-card"><span class="led"></span> VÍNCULO ACADÊMICO<p><strong>Ciência da Computação</strong></p><small>UFC · Campus de Quixadá</small></div>
-      <div class="side-links"><a href="mailto:hericsilvac@gmail.com">E-MAIL ↗</a><a href="https://github.com/hscHeric">GITHUB ↗</a><a href="https://www.linkedin.com/in/hscheric/">LINKEDIN ↗</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/0196386866512007">LATTES ↗</a></div>
-    </aside>
+    {% include sidebar.html %}
     <main>
-      <div class="hero-kicker"><span>FORMAÇÃO & EXPERIÊNCIA</span><span>ATUALIZADO EM 2026</span></div>
-      <section class="page-intro"><p class="eyebrow">CURRÍCULO ACADÊMICO E PROFISSIONAL</p><h1>Heric da Silva Cruz<span class="period">.</span></h1><p>Graduando em Ciência da Computação pela Universidade Federal do Ceará (UFC), Campus de Quixadá. Desenvolve pesquisa em teoria dos grafos e otimização combinatória, com foco em problemas de dominação e métodos meta-heurísticos. Possui experiência em desenvolvimento de software e atua em infraestrutura, DevOps e observabilidade de sistemas distribuídos.</p><div class="pub-download"><a href="https://busca-cv-lattes.cnpq.br/curriculo/0196386866512007">CURRÍCULO LATTES ↗</a><a href="https://www.linkedin.com/in/hscheric/">LINKEDIN ↗</a></div></section>
-      <section class="pub-section"><div class="section-index">01 / FORMAÇÃO</div><ul class="cv-list"><li><span class="date">2023 — atual</span><span><strong>Bacharelado em Ciência da Computação</strong><br>Universidade Federal do Ceará (UFC), Campus de Quixadá.<br><small>Pesquisa: meta-heurísticas baseadas em chaves aleatórias para o problema da Dominação {3}-Romana em grafos. Orientador: Atílio Gomes Luiz. Bolsista FUNCAP.</small></span></li><li><span class="date">2019 — 2021</span><span><strong>Ensino Médio</strong><br>Escola Estadual de Educação Profissional Dr. José Alves da Silveira.</span></li></ul></section>
-      <section id="experiencia" class="pub-section"><div class="section-index">02 / EXPERIÊNCIA</div><ul class="cv-list"><li><span class="date">10/2026 — atual</span><span><strong>Estagiário DevOps — Igeos</strong><br>Atuação em infraestrutura, observabilidade e automação de ambientes Kubernetes. Desenvolvimento de painéis e alertas; análise de logs, métricas e traces; apoio a testes, backups e documentação operacional.<br><small>Kubernetes, Docker, Linux, PostgreSQL, OpenTelemetry, Python, Bash e GitHub Actions.</small></span></li><li><span class="date">03/2026 — 09/2026</span><span><strong>Estagiário de Desenvolvimento — Fundação ASTEF</strong><br>Desenvolvimento e manutenção de serviços em C++ e Python, com processamento de imagens por OpenCV e integração de microsserviços via gRPC. Apoio à depuração, telemetria, builds e documentação técnica.</span></li><li><span class="date">05/2023 — 07/2023</span><span><strong>Bolsista — Programa Empreende UFC</strong><br>Participação em iniciativa de empreendedorismo e desenvolvimento de soluções tecnológicas na Universidade Federal do Ceará.</span></li></ul></section>
-      <section class="pub-section"><div class="section-index">03 / PESQUISA & DOCÊNCIA</div><ul class="cv-list"><li><span class="date">09/2025 — 04/2026</span><span><strong>Iniciação Científica — Dominação {3}-Romana em Grafos</strong><br>Investigação de propriedades de classes de grafos e desenvolvimento de algoritmos heurísticos e meta-heurísticos, incluindo algoritmos genéticos, para problemas de otimização combinatória. Bolsa FUNCAP.</span></li><li><span class="date">09/2024 — 08/2025</span><span><strong>Iniciação Científica — Dominação Romana Total em Grafos</strong><br>Estudo teórico e computacional do problema, com desenvolvimento de meta-heurísticas baseadas em algoritmos genéticos e chaves aleatórias enviesadas. Bolsa FUNCAP.</span></li><li><span class="date">03/2024 — 08/2024</span><span><strong>Iniciação à Docência — Projeto e Análise de Algoritmos</strong><br>Monitoria em análise assintótica, algoritmos em grafos, força bruta, algoritmos gulosos, divisão e conquista e programação dinâmica. Avaliação final: excelente.</span></li></ul></section>
-      <section class="pub-section"><div class="section-index">04 / PRÊMIOS</div><ul class="cv-list"><li><span class="date">2026</span><span><strong>1º lugar — Best Paper, trilha de Iniciação Científica</strong><br>16º Encontros Universitários da UFC, Campus de Quixadá.</span></li><li><span class="date">2025</span><span><strong>1º lugar — Best Paper, trilha de Iniciação Científica</strong><br>15º Encontros Universitários da UFC, Campus de Quixadá.</span></li><li><span class="date">2024</span><span><strong>3º lugar — III Maratona Empreendedora de Quixadá</strong></span></li></ul></section>
-      <section class="pub-section"><div class="section-index">05 / COMPETÊNCIAS</div><div><h2>Competências técnicas</h2><p class="cv-skills">C · C++ · Python · Rust · Go · Kubernetes · Docker · Linux · PostgreSQL · OpenTelemetry · gRPC · OpenCV · Git · automação · observabilidade</p></div></section>
-      <footer><span>HERIC DA SILVA CRUZ</span><a href="../">VOLTAR AO INÍCIO ↗</a><div id="wcb" class="carbonbadge wcb-d"></div><script src="https://unpkg.com/website-carbon-badges@1.1.3/b.min.js" defer></script></footer>
+      <div class="hero-kicker"><span>FORMAÇÃO E EXPERIÊNCIA</span><span>{{ p.location | upcase | escape }}</span></div>
+      <section class="page-intro"><p class="eyebrow">CURRÍCULO ACADÊMICO E PROFISSIONAL</p><h1 class="cv-name">{{ p.name | escape }}<span class="period">.</span></h1><p>{{ p.bio | escape }}</p><div class="pub-download"><a href="{{ p.lattes | escape }}">CURRÍCULO LATTES ↗</a><a href="{{ p.linkedin | escape }}">LINKEDIN ↗</a></div></section>
+      <section class="pub-section"><div class="section-index">01 / FORMAÇÃO</div><ul class="cv-list">
+        {% for item in p.education %}<li><span class="date">{{ item.period | escape }}</span><span><strong>{{ item.title | escape }}</strong><br>{{ item.institution | escape }}{% if item.campus %}, {{ item.campus | escape }}{% endif %}{% if item.detail %}<br><small>{{ item.detail | escape }}</small>{% endif %}</span></li>{% endfor %}
+      </ul></section>
+      <section id="experiencia" class="pub-section"><div class="section-index">02 / EXPERIÊNCIA PROFISSIONAL</div><ul class="cv-list">
+        {% for item in p.experience %}<li><span class="date">{{ item.period | escape }}</span><span><strong>{{ item.title | escape }} - {{ item.organization | escape }}</strong><br>{{ item.description | escape }}{% if item.technologies %}<br><small>{{ item.technologies | escape }}</small>{% endif %}</span></li>{% endfor %}
+      </ul></section>
+      <section class="pub-section"><div class="section-index">03 / PESQUISA E DOCÊNCIA</div><ul class="cv-list">
+        {% for item in p.research %}<li><span class="date">{{ item.period | escape }}</span><span><strong>{{ item.title | escape }}</strong><br>{{ item.description | escape }}</span></li>{% endfor %}
+      </ul></section>
+      <section class="pub-section"><div class="section-index">04 / PRÊMIOS E DISTINÇÕES</div><ul class="cv-list">
+        {% for award in p.awards %}<li><span class="date">{{ award.year }}</span><span><strong>{{ award.title | escape }}</strong><br>{{ award.venue | escape }}</span></li>{% endfor %}
+      </ul></section>
+      <section class="pub-section"><div class="section-index">05 / COMPETÊNCIAS</div><div><h2>Competências técnicas</h2><p class="cv-skills">{% for skill in p.skills %}{{ skill | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p></div></section>
+      {% include site-footer.html back_link=true %}
     </main>
   </div>
 </body>

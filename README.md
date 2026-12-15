@@ -1,24 +1,25 @@
-# Heric da Silva Cruz — página acadêmica
+# Heric da Silva Cruz
 
-Site pessoal estático, feito em HTML e CSS e publicado pelo GitHub Pages.
+Site acadêmico pessoal, construído com HTML, CSS e Jekyll. O GitHub Pages processa as páginas e os dados ao publicar a branch `main`.
 
-## Estrutura
+## Atualizar informações
 
-- `index.html`: apresentação e áreas de atuação.
-- `publications/`: produção bibliográfica, prêmios e referências BibTeX.
-- `cv/`: formação, experiência profissional, pesquisa, docência e competências.
-- `assets/style.css`: identidade visual e estilos responsivos.
+Edite [_data/profile.yml](_data/profile.yml) para atualizar nome, contato, localização, formação, áreas de pesquisa, experiência, prêmios, competências ou publicações. As páginas inicial, currículo e publicações são preenchidas a partir desse arquivo.
 
-As áreas de disciplinas e materiais estão fora da navegação por enquanto. Podem ser adicionadas quando houver conteúdo do mestrado para publicar.
+Este repositório é público e tudo o que estiver nele pode ser publicado. Mantenha no arquivo apenas informações que queira tornar públicas. Não coloque senhas, tokens, documentos privados ou dados pessoais que não queira divulgar.
 
-## Publicação
+Para adicionar ou remover um item, copie ou remova o bloco correspondente em `education`, `experience`, `research`, `awards`, `publications` ou `skills`. Cada publicação gera também uma entrada no arquivo `publications/refs.bib`.
 
-No GitHub, configure **Settings → Pages** para publicar a branch `main` a partir da pasta `/ (root)`. Depois, no diretório do repositório:
+Os arquivos de layout ficam em `_includes/`; o estilo visual está em `assets/style.css`. A localização pessoal é mantida em `location`. Os nomes oficiais da universidade e dos eventos acadêmicos preservam o Campus de Quixadá quando necessário.
+
+## Publicar
+
+O GitHub Pages deve publicar a branch `main` a partir da pasta `/ (root)`. Depois de editar os arquivos:
 
 ```sh
-git add index.html assets publications cv README.md
-git commit -m "Update academic personal website"
+git add _config.yml _data _includes README.md index.html assets cv publications
+git commit -S -m "Update academic personal website"
 git push origin main
 ```
 
-O endereço será `https://hscheric.github.io/` e o Pages pode levar alguns minutos para publicar as alterações.
+O site fica em `https://hscheric.github.io/`. A publicação pode levar alguns minutos.

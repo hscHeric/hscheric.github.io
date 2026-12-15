@@ -1,0 +1,11 @@
+{% assign p = site.data.profile %}
+<aside class="sidebar">
+  <div class="side-label">NAVEGAÇÃO <span>01-03</span></div>
+  <nav aria-label="Navegação principal">
+    <a class="{% if page.nav_active == 'home' %}selected{% endif %}" href="{{ '/' | relative_url }}"><b>01</b> Início <span>↗</span></a>
+    <a class="{% if page.nav_active == 'publications' %}selected{% endif %}" href="{{ '/publications/' | relative_url }}"><b>02</b> Publicações <span>↗</span></a>
+    <a class="{% if page.nav_active == 'cv' %}selected{% endif %}" href="{{ '/cv/' | relative_url }}"><b>03</b> Currículo <span>↗</span></a>
+  </nav>
+  <div class="side-card"><span class="led"></span> LOCALIZAÇÃO ATUAL<p><strong>{{ p.location | escape }}</strong></p><small>{{ p.role | escape }} - {{ p.employer | escape }}</small></div>
+  <div class="side-links"><a href="mailto:{{ p.email | escape }}">E-MAIL ↗</a><a href="{{ p.github | escape }}">GITHUB ↗</a><a href="{{ p.linkedin | escape }}">LINKEDIN ↗</a><a href="{{ p.lattes | escape }}">LATTES ↗</a></div>
+</aside>

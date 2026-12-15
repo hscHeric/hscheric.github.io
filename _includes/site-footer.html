@@ -1,0 +1,2 @@
+{% assign p = site.data.profile %}
+<footer><span class="copyright">© {{ site.time | date: "%Y" }} {{ p.name | upcase | escape }}</span>{% if include.back_link %}<a href="{{ '/' | relative_url }}">VOLTAR AO INÍCIO ↗</a>{% endif %}</footer>

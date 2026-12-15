@@ -1,0 +1,130 @@
+name: Heric da Silva Cruz
+first_name: Heric
+surname: da Silva Cruz
+monogram: HSC
+email: hericsilvac@gmail.com
+location: Quixeramobim, CE
+github: https://github.com/hscHeric
+linkedin: https://www.linkedin.com/in/hscheric/
+lattes: https://busca-cv-lattes.cnpq.br/curriculo/0196386866512007
+degree: Ciência da Computação
+university: Universidade Federal do Ceará (UFC)
+university_short: UFC
+campus: Campus de Quixadá
+degree_period: 2023 - atual
+publication_period: 2024 - 2026
+publications_intro: Produção bibliográfica em teoria dos grafos e otimização combinatória, com ênfase em problemas de dominação e métodos genéticos para otimização.
+role: Estagiário DevOps
+employer: Igeos
+role_period: 10/2026 - atual
+bio: >-
+  Graduando em Ciência da Computação pela Universidade Federal do Ceará (UFC), Campus de Quixadá. Desenvolve pesquisa em teoria dos grafos e otimização combinatória, com foco em problemas de dominação e métodos meta-heurísticos. Possui experiência em desenvolvimento de software e atua em infraestrutura, DevOps e observabilidade.
+homepage_bio: >-
+  Graduando em Ciência da Computação na Universidade Federal do Ceará, Campus de Quixadá. Desenvolve pesquisa em teoria dos grafos e otimização combinatória e atua profissionalmente em infraestrutura, DevOps e observabilidade.
+research_areas:
+  - Teoria dos grafos
+  - Otimização combinatória
+  - Meta-heurísticas
+  - Algoritmos genéticos
+  - DevOps e observabilidade
+education:
+  - period: 2023 - atual
+    title: Bacharelado em Ciência da Computação
+    institution: Universidade Federal do Ceará (UFC)
+    campus: Campus de Quixadá
+    detail: Pesquisa sobre meta-heurísticas baseadas em chaves aleatórias para o problema da Dominação {3}-Romana em grafos. Orientador - Atílio Gomes Luiz. Bolsista FUNCAP.
+  - period: 2019 - 2021
+    title: Ensino Médio
+    institution: Escola Estadual de Educação Profissional Dr. José Alves da Silveira
+    detail: ""
+experience:
+  - period: 10/2026 - atual
+    title: Estagiário DevOps
+    organization: Igeos
+    description: Atuação em infraestrutura, observabilidade e automação de ambientes Kubernetes. Desenvolvimento de painéis e alertas; análise de logs, métricas e traces; apoio a testes, backups e documentação operacional.
+    technologies: Kubernetes, Docker, Linux, PostgreSQL, OpenTelemetry, Python, Bash e GitHub Actions
+  - period: 03/2026 - 09/2026
+    title: Estagiário de Desenvolvimento
+    organization: Fundação ASTEF
+    description: Desenvolvimento e manutenção de serviços em C++ e Python, com processamento de imagens por OpenCV e integração de microsserviços via gRPC. Apoio à depuração, telemetria, builds e documentação técnica.
+    technologies: C++, Python, OpenCV, gRPC, Docker, Linux e Git
+  - period: 03/2026 - 04/2026
+    title: Estagiário de Desenvolvimento de Software
+    organization: Núcleo de Práticas em Informática (NPI), UFC
+    description: Participação em análise, desenvolvimento e testes de sistemas web.
+    technologies: Java, Spring Boot, Vue.js, Vuetify e Git
+research:
+  - period: 09/2025 - 04/2026
+    title: Iniciação Científica - Dominação {3}-Romana em Grafos
+    description: Investigação de propriedades de classes de grafos e desenvolvimento de algoritmos heurísticos e meta-heurísticos, incluindo algoritmos genéticos, para problemas de otimização combinatória. Bolsa FUNCAP.
+  - period: 09/2024 - 08/2025
+    title: Iniciação Científica - Dominação Romana Total em Grafos
+    description: Estudo teórico e computacional do problema e desenvolvimento de meta-heurísticas baseadas em algoritmos genéticos e chaves aleatórias enviesadas. Bolsa FUNCAP.
+  - period: 03/2024 - 08/2024
+    title: Iniciação à Docência - Projeto e Análise de Algoritmos
+    description: Monitoria em análise assintótica, algoritmos em grafos, força bruta, algoritmos gulosos, divisão e conquista e programação dinâmica. Avaliação final - excelente.
+  - period: 05/2023 - 07/2023
+    title: Bolsista - Programa Empreende UFC
+    description: Participação em iniciativa de empreendedorismo e desenvolvimento de soluções tecnológicas na Universidade Federal do Ceará.
+awards:
+  - year: 2026
+    title: 1º lugar - Best Paper, categoria Iniciação Científica
+    venue: 16º Encontros Universitários da UFC, Campus de Quixadá
+  - year: 2025
+    title: 1º lugar - Best Paper, categoria Iniciação Científica
+    venue: 15º Encontros Universitários da UFC, Campus de Quixadá
+  - year: 2024
+    title: 3º lugar - III Maratona Empreendedora de Quixadá
+    venue: SEBRE
+publications:
+  - key: cruz2026dom3romana
+    year: 2026
+    title: Algoritmo Genético de Chaves Aleatórias Enviesadas para o Problema da Dominação {3}-Romana em Grafos
+    authors: Heric da Silva Cruz e Atílio Gomes Luiz
+    bib_author: Heric da Silva Cruz and Atílio Gomes Luiz
+    venue: Trabalhos Apresentados - Encontros Universitários da UFC 2026, Campus de Quixadá
+    booktitle: Trabalhos Apresentados - Encontros Universitários da UFC 2026
+    pages: 171-176
+    award: 1º lugar - Best Paper, Iniciação Científica
+  - key: cruz2025domtotal
+    year: 2025
+    title: Algoritmo Genético de Chaves Aleatórias Enviesadas para o Problema da Dominação Romana Total
+    authors: Heric da Silva Cruz e Atílio Gomes Luiz
+    bib_author: Heric da Silva Cruz and Atílio Gomes Luiz
+    venue: Anais dos Encontros Universitários da UFC 2025, Campus de Quixadá
+    booktitle: Anais dos Encontros Universitários da UFC 2025 - Campus de Quixadá
+    pages: 1-5
+    award: 1º lugar - Best Paper, Iniciação Científica
+  - key: cruz2025agpli
+    year: 2025
+    title: Algoritmo Genético e Programa Linear Inteiro para o Problema da Dominação Romana Total
+    authors: Heric da Silva Cruz
+    bib_author: Heric da Silva Cruz
+    venue: Anais do X Encontro de Teoria da Computação (ETC 2025), Sociedade Brasileira de Computação
+    booktitle: Anais do X Encontro de Teoria da Computação
+    pages: 26
+    publisher: Sociedade Brasileira de Computação
+  - key: cruz2024domromana
+    year: 2024
+    title: Algoritmo Genético para Dominação Romana em Grafos
+    authors: Heric da Silva Cruz e Atílio Gomes Luiz
+    bib_author: Heric da Silva Cruz and Atílio Gomes Luiz
+    venue: Anais dos Encontros Universitários da UFC 2024, Campus de Quixadá
+    booktitle: Anais dos Encontros Universitários da UFC 2024 - Campus de Quixadá
+    pages: 586-592
+skills:
+  - C
+  - C++
+  - Python
+  - Rust
+  - Go
+  - Kubernetes
+  - Docker
+  - Linux
+  - PostgreSQL
+  - OpenTelemetry
+  - gRPC
+  - OpenCV
+  - Git
+  - Automação
+  - Observabilidade
