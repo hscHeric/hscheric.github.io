@@ -1,23 +1,24 @@
-# [Seu nome] — página pessoal
+# Heric da Silva Cruz — página acadêmica
 
-Site estático em HTML e CSS, publicado pelo GitHub Pages no repositório `hscheric.github.io`.
+Site pessoal estático, feito em HTML e CSS e publicado pelo GitHub Pages.
 
-## Personalizar
+## Estrutura
 
-1. Procure por `[Seu nome]`, `[Universidade]` e textos entre colchetes e troque pelos seus dados.
-2. Atualize as seções de `index.html`.
-3. Inclua publicações em `publications/index.html` e referências em `publications/refs.bib`.
-4. Coloque PDFs públicos nas pastas correspondentes (por exemplo, `cv/curriculo.pdf`).
-5. Use apenas materiais que você tem autorização para compartilhar.
+- `index.html`: apresentação e áreas de atuação.
+- `publications/`: produção bibliográfica, prêmios e referências BibTeX.
+- `cv/`: formação, experiência profissional, pesquisa, docência e competências.
+- `assets/style.css`: identidade visual e estilos responsivos.
 
-## Publicar
+As áreas de disciplinas e materiais estão fora da navegação por enquanto. Podem ser adicionadas quando houver conteúdo do mestrado para publicar.
 
-Depois de configurar o repositório no GitHub Pages para publicar a partir da branch `main` e da pasta `/ (root)`, faça:
+## Publicação
+
+No GitHub, configure **Settings → Pages** para publicar a branch `main` a partir da pasta `/ (root)`. Depois, no diretório do repositório:
 
 ```sh
-git add index.html assets publications courses materials cv README.md
-git commit -m "Create personal academic website"
+git add index.html assets publications cv README.md
+git commit -m "Update academic personal website"
 git push origin main
 ```
 
-O Pages publica as alterações após alguns minutos em `https://SEU_USUARIO.github.io/`.
+O endereço será `https://hscheric.github.io/` e o Pages pode levar alguns minutos para publicar as alterações.

@@ -3,39 +3,70 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Página acadêmica de [Seu nome], estudante de Ciência da Computação.">
-  <title>[Seu nome] — Ciência da Computação</title>
+  <meta name="description" content="Heric da Silva Cruz — graduando em Ciência da Computação na UFC, pesquisador em otimização combinatória e estagiário DevOps.">
+  <title>Heric da Silva Cruz — Ciência da Computação</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="site-title" href="./">[Seu nome]</a>
-    <p>Estudante de Ciência da Computação · [Universidade]</p>
-    <nav aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a><a href="publications/">Publicações</a><a href="courses/">Disciplinas</a><a href="materials/">Materiais</a><a href="cv/">Currículo</a>
-    </nav>
+  <div class="pixel-field" aria-hidden="true"></div>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="Heric da Silva Cruz, página inicial"><span class="mark">HSC</span><span>heric da silva cruz<span class="cursor">_</span></span></a>
+    <div class="masthead-note">CADERNO DIGITAL <span>///</span> CIÊNCIA DA COMPUTAÇÃO</div>
   </header>
-  <main>
-    <section id="sobre">
-      <h1>Olá, sou [Seu nome].</h1>
-      <p>Sou estudante de Ciência da Computação na [Universidade]. Tenho interesse em [áreas de interesse — por exemplo: segurança, sistemas, algoritmos].</p>
-      <p>Este é meu espaço para reunir projetos, trabalhos acadêmicos, materiais de estudo e publicações.</p>
-      <p class="links"><a href="mailto:seu.email@example.com">E-mail</a> · <a href="https://github.com/SEU_USUARIO">GitHub</a> · <a href="https://www.linkedin.com/">LinkedIn</a></p>
-    </section>
-    <section id="destaques">
-      <h2>Em destaque</h2>
-      <ul class="item-list">
-        <li><span class="date">[2026]</span><span><a href="publications/">[Título do trabalho ou publicação]</a> <span class="badge">★ Premiado</span><br><small>[Evento, disciplina ou instituição]</small></span></li>
-        <li><span class="date">[2025]</span><span><a href="courses/">[Projeto ou disciplina em andamento]</a><br><small>[Uma linha de contexto]</small></span></li>
-      </ul>
-    </section>
-    <section id="atualizacoes">
-      <h2>Novidades</h2>
-      <ul class="item-list">
-        <li><span class="date">[mês/ano]</span><span>[Uma atualização curta: projeto, evento, curso ou conquista.]</span></li>
-      </ul>
-    </section>
-  </main>
-  <footer><p>Feito com HTML e CSS simples · <a href="mailto:seu.email@example.com">Contato</a></p></footer>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="side-label">NAVEGAÇÃO <span>01—03</span></div>
+      <nav aria-label="Navegação principal">
+        <a class="selected" href="#inicio"><b>01</b> Início <span>↗</span></a>
+        <a href="publications/"><b>02</b> Publicações <span>↗</span></a>
+        <a href="cv/"><b>03</b> Currículo <span>↗</span></a>
+      </nav>
+      <div class="side-card">
+        <span class="led"></span> AGORA
+        <p>Graduando em<br><strong>Ciência da Computação</strong></p>
+        <small>UFC · 2023—atual</small>
+      </div>
+      <div class="side-links"><a href="mailto:hericsilvaho@gmail.com">E-MAIL ↗</a><a href="https://github.com/hscHeric">GITHUB ↗</a><a href="https://www.linkedin.com/in/hscheric/">LINKEDIN ↗</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/0196386866512007">LATTES ↗</a></div>
+    </aside>
+
+    <main id="inicio">
+      <div class="hero-kicker"><span>PERFIL PESSOAL</span><span>QUIXERAMOBIM, CE · 2026</span></div>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">PERFIL ACADÊMICO</p>
+          <h1>Heric<br><span class="full-name">da Silva Cruz</span><i>.</i></h1>
+          <p class="intro">Graduando em Ciência da Computação na Universidade Federal do Ceará, Campus de Quixadá. Desenvolvo pesquisa em teoria dos grafos e otimização combinatória e atuo profissionalmente em infraestrutura, DevOps e observabilidade de sistemas distribuídos.</p>
+          <a class="action" href="mailto:hericsilvaho@gmail.com">↗ &nbsp; HERICSILVAHO@GMAIL.COM</a>
+        </div>
+        <div class="hero-art" aria-label="Monograma HC em arte pixelada">
+          <div class="art-caption">FIG. 01 <span>GRAFOS / OTIMIZAÇÃO / SISTEMAS</span></div>
+          <div class="pixel-monogram"><span>H</span><span>S</span><span>C</span></div>
+          <div class="art-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="art-foot">HSC—001 <span>QUIXADÁ, CE</span></div>
+        </div>
+      </section>
+
+      <section class="about section-block">
+        <div class="section-index">01 / SOBRE</div>
+        <div><h2>Pesquisa em otimização,<br>software e infraestrutura.</h2>
+          <p>Graduando pela UFC, desenvolve pesquisa sobre problemas de dominação em grafos e métodos meta-heurísticos. Sua experiência também inclui desenvolvimento de software e atividades de infraestrutura e observabilidade. Este site reúne sua produção acadêmica e trajetória profissional.</p>
+          <div class="tags"><span>UFC — QUIXADÁ</span><span>GRAFOS & META-HEURÍSTICAS</span><span>DEVOPS & OBSERVABILIDADE</span></div>
+        </div>
+      </section>
+
+      <section class="section-block highlights">
+        <div class="section-index">02 / POR AQUI</div>
+        <div><h2>Um índice do que faço.</h2>
+          <a class="feature-row" href="publications/"><span class="feature-icon">✳</span><span><strong>Publicações & pesquisa</strong><small>Dominação romana, grafos e algoritmos genéticos.</small></span><span class="arrow">↗</span></a>
+          <a class="feature-row" href="cv/#experiencia"><span class="feature-icon">⌘</span><span><strong>Experiência</strong><small>DevOps, desenvolvimento de software e docência.</small></span><span class="arrow">↗</span></a>
+          <a class="feature-row" href="cv/"><span class="feature-icon">▧</span><span><strong>Currículo</strong><small>Formação, experiência e atuação em pesquisa.</small></span><span class="arrow">↗</span></a>
+        </div>
+      </section>
+
+      <section class="award-strip"><span class="award-star">✳</span><div><span class="eyebrow">CONQUISTA RECENTE</span><p>1º lugar — Best Paper, trilha de Iniciação Científica, Encontros Universitários da UFC 2026. <span class="award-chip">★ PREMIADO</span></p></div><a href="publications/">VER PUBLICAÇÕES ↗</a></section>
+      <footer><span>FEITO NO CEARÁ, COM CURIOSIDADE.</span><span>© 2026 HERIC DA SILVA CRUZ</span><a href="https://websitecarbon.com/" target="_blank" rel="noopener noreferrer">WEBSITE CARBON ↗</a></footer>
+    </main>
+  </div>
 </body>
 </html>
