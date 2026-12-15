@@ -10,13 +10,8 @@ lattes: https://busca-cv-lattes.cnpq.br/curriculo/0196386866512007
 degree: Ciência da Computação
 university: Universidade Federal do Ceará (UFC)
 university_short: UFC
-campus: Campus de Quixadá
-degree_period: 2023 - atual
 publication_period: 2024 - 2026
 publications_intro: Produção bibliográfica em teoria dos grafos e otimização combinatória, com ênfase em problemas de dominação e métodos genéticos para otimização.
-role: Estagiário DevOps
-employer: Igeos
-role_period: 10/2026 - atual
 bio: >-
   Graduando em Ciência da Computação pela Universidade Federal do Ceará (UFC), Campus de Quixadá. Desenvolve pesquisa em teoria dos grafos e otimização combinatória, com foco em problemas de dominação e métodos meta-heurísticos. Possui experiência em desenvolvimento de software e atua em infraestrutura, DevOps e observabilidade.
 homepage_bio: >-
@@ -32,6 +27,7 @@ education:
     title: Bacharelado em Ciência da Computação
     institution: Universidade Federal do Ceará (UFC)
     campus: Campus de Quixadá
+    current: true
     detail: Pesquisa sobre meta-heurísticas baseadas em chaves aleatórias para o problema da Dominação {3}-Romana em grafos. Orientador - Atílio Gomes Luiz. Bolsista FUNCAP.
   - period: 2019 - 2021
     title: Ensino Médio
@@ -41,6 +37,7 @@ experience:
   - period: 10/2026 - atual
     title: Estagiário DevOps
     organization: Igeos
+    current: true
     description: Atuação em infraestrutura, observabilidade e automação de ambientes Kubernetes. Desenvolvimento de painéis e alertas; análise de logs, métricas e traces; apoio a testes, backups e documentação operacional.
     technologies: Kubernetes, Docker, Linux, PostgreSQL, OpenTelemetry, Python, Bash e GitHub Actions
   - period: 03/2026 - 09/2026
@@ -63,16 +60,20 @@ research:
   - period: 03/2024 - 08/2024
     title: Iniciação à Docência - Projeto e Análise de Algoritmos
     description: Monitoria em análise assintótica, algoritmos em grafos, força bruta, algoritmos gulosos, divisão e conquista e programação dinâmica. Avaliação final - excelente.
+activities:
   - period: 05/2023 - 07/2023
-    title: Bolsista - Programa Empreende UFC
-    description: Participação em iniciativa de empreendedorismo e desenvolvimento de soluções tecnológicas na Universidade Federal do Ceará.
+    title: Programa Empreende UFC
+    organization: Universidade Federal do Ceará
+    description: Bolsista do programa com participação no desenvolvimento da iniciativa ConecteVidas, selecionada pelo Empreende UFC.
 awards:
   - year: 2026
     title: 1º lugar - Best Paper, categoria Iniciação Científica
     venue: 16º Encontros Universitários da UFC, Campus de Quixadá
+    publication_key: cruz2026dom3romana
   - year: 2025
     title: 1º lugar - Best Paper, categoria Iniciação Científica
     venue: 15º Encontros Universitários da UFC, Campus de Quixadá
+    publication_key: cruz2025domtotal
   - year: 2024
     title: 3º lugar - III Maratona Empreendedora de Quixadá
     venue: SEBRE
@@ -128,3 +129,6 @@ skills:
   - Git
   - Automação
   - Observabilidade
+languages:
+  - name: Português
+    description: Compreensão, fala, leitura e escrita em nível bom.

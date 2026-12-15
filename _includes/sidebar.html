@@ -6,6 +6,16 @@
     <a class="{% if page.nav_active == 'publications' %}selected{% endif %}" href="{{ '/publications/' | relative_url }}"><b>02</b> Publicações <span>↗</span></a>
     <a class="{% if page.nav_active == 'cv' %}selected{% endif %}" href="{{ '/cv/' | relative_url }}"><b>03</b> Currículo <span>↗</span></a>
   </nav>
-  <div class="side-card"><span class="led"></span> LOCALIZAÇÃO ATUAL<p><strong>{{ p.location | escape }}</strong></p><small>{{ p.role | escape }} - {{ p.employer | escape }}</small></div>
-  <div class="side-links"><a href="mailto:{{ p.email | escape }}">E-MAIL ↗</a><a href="{{ p.github | escape }}">GITHUB ↗</a><a href="{{ p.linkedin | escape }}">LINKEDIN ↗</a><a href="{{ p.lattes | escape }}">LATTES ↗</a></div>
+  <div class="side-card">
+    <div class="side-card-title"><span class="led"></span> VÍNCULOS ATUAIS</div>
+    {% for item in p.education %}{% if item.current %}<div class="affiliation-item"><span class="affiliation-type">FORMAÇÃO</span><strong>{{ item.title | escape }}</strong><small>{{ item.institution | escape }}, {{ item.campus | escape }}</small><small>{{ item.period | escape }}</small></div>{% endif %}{% endfor %}
+    {% for item in p.experience %}{% if item.current %}<div class="affiliation-item"><span class="affiliation-type">ATUAÇÃO PROFISSIONAL</span><strong>{{ item.title | escape }}</strong><small>{{ item.organization | escape }}</small><small>{{ item.period | escape }}</small></div>{% endif %}{% endfor %}
+  </div>
+  <div class="side-links">
+    <div class="side-links-label">CONTATO E PERFIS</div>
+    <a href="mailto:{{ p.email | escape }}"><span class="link-symbol">@</span><span>E-mail</span><span class="link-arrow">↗</span></a>
+    <a href="{{ p.github | escape }}"><span class="link-symbol">GH</span><span>GitHub</span><span class="link-arrow">↗</span></a>
+    <a href="{{ p.linkedin | escape }}"><span class="link-symbol">in</span><span>LinkedIn</span><span class="link-arrow">↗</span></a>
+    <a href="{{ p.lattes | escape }}"><span class="link-symbol">L</span><span>Lattes</span><span class="link-arrow">↗</span></a>
+  </div>
 </aside>

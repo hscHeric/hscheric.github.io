@@ -27,7 +27,7 @@ nav_active: home
           <a class="action" href="mailto:{{ p.email | escape }}">↗ &nbsp; {{ p.email | upcase | escape }}</a>
         </div>
         <div class="hero-art" aria-label="Monograma {{ p.monogram | escape }} em arte pixelada">
-          <div class="art-caption">FIG. 01 <span>GRAFOS / OTIMIZAÇÃO / SISTEMAS</span></div>
+          <div class="art-caption">FIG. 01 <span>GRAFOS / OTIMIZAÇÃO / ALGORITMOS</span></div>
           <div class="pixel-monogram">{{ p.monogram | escape }}</div>
           <div class="art-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <div class="art-foot">{{ p.monogram | escape }}-001 <span>{{ p.location | upcase | escape }}</span></div>
@@ -46,7 +46,7 @@ nav_active: home
         <div class="section-index">02 / ATUAÇÃO</div>
         <div><h2>Pesquisa e produção acadêmica.</h2>
           <a class="feature-row" href="{{ '/publications/' | relative_url }}"><span class="feature-icon">✳</span><span><strong>Publicações e prêmios</strong><small>Trabalhos em teoria dos grafos e otimização combinatória.</small></span><span class="arrow">↗</span></a>
-          <a class="feature-row" href="{{ '/cv/#experiencia' | relative_url }}"><span class="feature-icon">⌘</span><span><strong>Experiência profissional</strong><small>{{ p.role | escape }} - {{ p.employer | escape }}</small></span><span class="arrow">↗</span></a>
+          <a class="feature-row" href="{{ '/cv/#experiencia' | relative_url }}"><span class="feature-icon">⌘</span><span><strong>Experiência profissional</strong><small>{% for item in p.experience %}{% if item.current %}{{ item.title | escape }} - {{ item.organization | escape }}, {{ item.period | escape }}{% endif %}{% endfor %}</small></span><span class="arrow">↗</span></a>
           <a class="feature-row" href="{{ '/cv/' | relative_url }}"><span class="feature-icon">▧</span><span><strong>Currículo</strong><small>Formação, pesquisa, experiência e competências.</small></span><span class="arrow">↗</span></a>
         </div>
       </section>

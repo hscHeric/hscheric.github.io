@@ -29,10 +29,14 @@ nav_active: cv
       <section class="pub-section"><div class="section-index">03 / PESQUISA E DOCÊNCIA</div><ul class="cv-list">
         {% for item in p.research %}<li><span class="date">{{ item.period | escape }}</span><span><strong>{{ item.title | escape }}</strong><br>{{ item.description | escape }}</span></li>{% endfor %}
       </ul></section>
-      <section class="pub-section"><div class="section-index">04 / PRÊMIOS E DISTINÇÕES</div><ul class="cv-list">
+      <section class="pub-section"><div class="section-index">04 / INOVAÇÃO E EMPREENDEDORISMO</div><ul class="cv-list">
+        {% for item in p.activities %}<li><span class="date">{{ item.period | escape }}</span><span><strong>{{ item.title | escape }}</strong> - {{ item.organization | escape }}<br>{{ item.description | escape }}</span></li>{% endfor %}
+      </ul></section>
+      <section class="pub-section"><div class="section-index">05 / PRÊMIOS E DISTINÇÕES</div><ul class="cv-list">
         {% for award in p.awards %}<li><span class="date">{{ award.year }}</span><span><strong>{{ award.title | escape }}</strong><br>{{ award.venue | escape }}</span></li>{% endfor %}
       </ul></section>
-      <section class="pub-section"><div class="section-index">05 / COMPETÊNCIAS</div><div><h2>Competências técnicas</h2><p class="cv-skills">{% for skill in p.skills %}{{ skill | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p></div></section>
+      <section class="pub-section"><div class="section-index">06 / COMPETÊNCIAS</div><div><h2>Competências técnicas</h2><p class="cv-skills">{% for skill in p.skills %}{{ skill | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p></div></section>
+      <section class="pub-section"><div class="section-index">07 / IDIOMAS</div><ul class="cv-list">{% for language in p.languages %}<li><span class="date">{{ language.name | escape }}</span><span>{{ language.description | escape }}</span></li>{% endfor %}</ul></section>
       {% include site-footer.html back_link=true %}
     </main>
   </div>

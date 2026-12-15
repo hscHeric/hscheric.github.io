@@ -27,9 +27,10 @@ nav_active: publications
           {% endfor %}
         </ul>
       </section>
-      <section class="pub-section"><div class="section-index">02 / PRÊMIOS</div><ul class="cv-list">
-        {% for award in p.awards %}<li><span class="date">{{ award.year }}</span><span><strong>{{ award.title | escape }}</strong><br>{{ award.venue | escape }}</span></li>{% endfor %}
-      </ul></section>
+      {% assign other_awards = p.awards | where_exp: "award", "award.publication_key == nil" %}
+      {% if other_awards.size > 0 %}<section class="pub-section"><div class="section-index">02 / OUTRAS DISTINÇÕES</div><ul class="cv-list">
+        {% for award in other_awards %}<li><span class="date">{{ award.year }}</span><span><strong>{{ award.title | escape }}</strong><br>{{ award.venue | escape }}</span></li>{% endfor %}
+      </ul></section>{% endif %}
       <section class="pub-download"><a href="{{ '/publications/refs.bib' | relative_url }}">BAIXAR REFERÊNCIAS BIBTEX ↗</a><a href="{{ p.lattes | escape }}">REGISTRO COMPLETO NO LATTES ↗</a></section>
       {% include site-footer.html back_link=true %}
     </main>
