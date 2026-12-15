@@ -2,13 +2,13 @@
 permalink: /publications/refs.bib
 ---
 {% for publication in site.data.profile.publications %}
-@inproceedings{{ "{" }}{{ publication.key }},
-  author    = {{ "{" }}{{ publication.bib_author }}{{ "}" }},
-  title     = {{ "{" }}{{ publication.title }}{{ "}" }},
-  booktitle = {{ "{" }}{{ publication.booktitle }}{{ "}" }},
-  year      = {{ "{" }}{{ publication.year }}{{ "}" }},{% if publication.pages %}
-  pages     = {{ "{" }}{{ publication.pages }}{{ "}" }},{% endif %}{% if publication.publisher %}
-  publisher = {{ "{" }}{{ publication.publisher }}{{ "}" }},{% endif %}{% if publication.award %}
-  note      = {{ "{" }}{{ publication.award }}{{ "}" }},{% endif %}
+@inproceedings{ {{ publication.key }},
+  author    = { {{ publication.bib_author }} },
+  title     = { {{ publication.title }} },
+  booktitle = { {{ publication.booktitle }} },
+  year      = { {{ publication.year }} },{% if publication.pages %}
+  pages     = { {{ publication.pages }} },{% endif %}{% if publication.publisher %}
+  publisher = { {{ publication.publisher }} },{% endif %}{% if publication.award %}
+  note      = { {{ publication.award }} },{% endif %}
 }
 {% endfor %}
