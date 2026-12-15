@@ -28,7 +28,7 @@ nav_active: home
         </div>
         <div class="hero-art" aria-label="Monograma {{ p.monogram | escape }} em arte pixelada">
           <div class="art-caption">FIG. 01 <span>GRAFOS / OTIMIZAÇÃO / ALGORITMOS</span></div>
-          <div class="pixel-monogram">{{ p.monogram | escape }}</div>
+          <div class="pixel-monogram">{% assign monogram_letters = p.monogram | split: '' %}{% for letter in monogram_letters %}<span>{{ letter | escape }}</span>{% endfor %}</div>
           <div class="art-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <div class="art-foot">{{ p.monogram | escape }}-001 <span>{{ p.location | upcase | escape }}</span></div>
         </div>

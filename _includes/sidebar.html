@@ -8,8 +8,8 @@
   </nav>
   <div class="side-card">
     <div class="side-card-title"><span class="led"></span> VÍNCULOS ATUAIS</div>
-    {% for item in p.education %}{% if item.current %}<div class="affiliation-item"><span class="affiliation-type">FORMAÇÃO</span><strong>{{ item.title | escape }}</strong><small>{{ item.institution | escape }}, {{ item.campus | escape }}</small><small>{{ item.period | escape }}</small></div>{% endif %}{% endfor %}
-    {% for item in p.experience %}{% if item.current %}<div class="affiliation-item"><span class="affiliation-type">ATUAÇÃO PROFISSIONAL</span><strong>{{ item.title | escape }}</strong><small>{{ item.organization | escape }}</small><small>{{ item.period | escape }}</small></div>{% endif %}{% endfor %}
+    {% for item in p.education %}{% if item.current %}<div class="affiliation-item"><span class="affiliation-type">FORMAÇÃO</span><strong>{{ item.title | escape }}</strong><span class="affiliation-institution">{{ item.institution | escape }}, {{ item.campus | escape }}</span><span class="affiliation-period">{{ item.period | escape }}</span></div>{% endif %}{% endfor %}
+    {% for item in p.experience %}{% if item.current %}<div class="affiliation-item"><span class="affiliation-type">ATUAÇÃO PROFISSIONAL</span><strong>{{ item.title | escape }}</strong><span class="affiliation-institution">{{ item.organization | escape }}</span><span class="affiliation-period">{{ item.period | escape }}</span></div>{% endif %}{% endfor %}
   </div>
   <div class="side-links">
     <div class="side-links-label">CONTATO E PERFIS</div>
