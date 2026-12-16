@@ -8,7 +8,7 @@ Edite [_data/profile.yml](_data/profile.yml) para atualizar nome, contato, local
 
 Este repositório é público e tudo o que estiver nele pode ser publicado. Mantenha no arquivo apenas informações que queira tornar públicas. Não coloque senhas, tokens, documentos privados ou dados pessoais que não queira divulgar.
 
-Para adicionar ou remover um item, copie ou remova o bloco correspondente em `research_areas`, `education`, `experience`, `research`, `activities`, `awards`, `publications`, `skills` ou `languages`. Cada publicação gera também uma entrada no arquivo `publications/refs.bib`.
+Para adicionar ou remover um item, copie ou remova o bloco correspondente em `research_areas`, `education`, `experience`, `research`, `activities`, `awards`, `publications`, `skills` ou `languages`. Em cada publicação, `text_url` aponta para o texto completo e `proceedings_url` aponta para os anais. Cada publicação gera também uma entrada no arquivo `publications/refs.bib`.
 
 Os vínculos exibidos na coluna lateral são os itens de `education` e `experience` marcados com `current: true`. Remova essa marcação quando um vínculo terminar ou adicione-a ao vínculo atual.
 

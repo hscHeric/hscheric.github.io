@@ -87,6 +87,8 @@ publications:
     booktitle: Trabalhos Apresentados - Encontros Universitários da UFC 2026
     pages: 171-176
     award: 1º lugar - Best Paper, Iniciação Científica
+    text_url: https://drive.google.com/file/d/1upUwg4Ov3LFlDWogDceQHfJRW7ISIVUf/view?usp=drive_link
+    proceedings_url: https://www.quixada.ufc.br/evento/encontros-universitarios/
   - key: cruz2025domtotal
     year: 2025
     title: Algoritmo Genético de Chaves Aleatórias Enviesadas para o Problema da Dominação Romana Total
@@ -96,6 +98,8 @@ publications:
     booktitle: Anais dos Encontros Universitários da UFC 2025 - Campus de Quixadá
     pages: 1-5
     award: 1º lugar - Best Paper, Iniciação Científica
+    text_url: https://drive.google.com/file/d/1sBKa923qOb9mu13sBonyMf33qk57Y8GE/view?usp=drive_link
+    proceedings_url: https://www.quixada.ufc.br/evento/encontros-universitarios/
   - key: cruz2025agpli
     year: 2025
     title: Algoritmo Genético e Programa Linear Inteiro para o Problema da Dominação Romana Total
@@ -105,6 +109,8 @@ publications:
     booktitle: Anais do X Encontro de Teoria da Computação
     pages: 26
     publisher: Sociedade Brasileira de Computação
+    text_url: https://sol.sbc.org.br/index.php/etc/article/view/36053/35840
+    proceedings_url: https://sol.sbc.org.br/index.php/etc/issue/view/1534
   - key: cruz2024domromana
     year: 2024
     title: Algoritmo Genético para Dominação Romana em Grafos
@@ -113,6 +119,8 @@ publications:
     venue: Anais dos Encontros Universitários da UFC 2024, Campus de Quixadá
     booktitle: Anais dos Encontros Universitários da UFC 2024 - Campus de Quixadá
     pages: 586-592
+    text_url: https://drive.google.com/file/d/1zZGCnUbJ29mIvXpLOFdFH9RYec3hhc9l/view?usp=drive_link
+    proceedings_url: https://www.quixada.ufc.br/evento/encontros-universitarios/
 skills:
   - C
   - C++

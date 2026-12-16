@@ -23,7 +23,7 @@ nav_active: publications
       <section class="pub-section"><div class="section-index">01 / ANAIS DE EVENTOS</div>
         <ul class="item-list">
           {% for publication in p.publications %}
-          <li><span class="date">{{ publication.year }}</span><span><strong>{{ publication.title | escape }}</strong><br>{{ publication.authors | escape }}. <em>{{ publication.venue | escape }}</em>{% if publication.pages %}, p. {{ publication.pages | escape }}{% endif %}.{% if publication.award %}<br><span class="badge">★ {{ publication.award | escape }}</span>{% endif %}<br><a href="{{ '/publications/refs.bib' | relative_url }}">BibTeX</a></span></li>
+          <li><span class="date">{{ publication.year }}</span><div class="publication-entry"><strong>{{ publication.title | escape }}</strong><br>{{ publication.authors | escape }}. <em>{{ publication.venue | escape }}</em>{% if publication.pages %}, p. {{ publication.pages | escape }}{% endif %}.{% if publication.award %}<br><span class="badge">★ {{ publication.award | escape }}</span>{% endif %}<div class="publication-links"><a href="{{ publication.text_url | escape }}" target="_blank" rel="noopener noreferrer">Texto completo ↗</a><a href="{{ publication.proceedings_url | escape }}" target="_blank" rel="noopener noreferrer">Anais ↗</a><a href="{{ '/publications/refs.bib' | relative_url }}">BibTeX</a></div></div></li>
           {% endfor %}
         </ul>
       </section>
